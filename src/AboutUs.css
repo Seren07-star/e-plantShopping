@@ -1,0 +1,19 @@
+.about-us-container {
+  width: 100%;
+  text-align: justify;
+}
+
+.about-us-description {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.about-us-content {
+  font-size: 16px;
+  color: white;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
